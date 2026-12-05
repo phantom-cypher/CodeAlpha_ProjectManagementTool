@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StrideBoard — Project Management Tool</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">S</span>
+      <span>StrideBoard</span>
+    </a>
+
+    <div class="topbar-right" id="topbar-right"></div>
+  </header>
+
+  <div class="workspace" id="workspace-root">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-section-header">
+          <span>Group Projects</span>
+          <button class="btn btn-primary btn-sm" id="new-project-btn" type="button">+ New</button>
+        </div>
+        <div class="project-list" id="project-list"></div>
+      </div>
+
+      <div id="members-panel" style="display:none;">
+        <div class="sidebar-section-header">
+          <span>Project Members</span>
+        </div>
+        <div class="member-list" id="member-list"></div>
+        <form id="add-member-form" style="display:grid;gap:0.45rem;margin-top:0.75rem;">
+          <select class="select" id="add-member-select">
+            <option value="">Invite teammate...</option>
+          </select>
+          <button class="btn btn-outline btn-sm" type="submit">Add to Project</button>
+        </form>
+      </div>
+    </aside>
+
+    <main class="board-main" id="board-main"></main>
+  </div>
+
+  <div id="modal-root"></div>
+  <script type="module" src="/js/board.js"></script>
+</body>
+</html>
